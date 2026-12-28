@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>لیگ خوش‌صحبتی</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="wrap">
+    <header class="hero">
+      <div class="mark">−</div>
+      <div><p class="eyebrow">پنل اختصاصی گروه</p><h1>لیگ خوش‌صحبتی</h1><p class="sub">رقابت در گفتار محترمانه</p></div>
+      <div class="live"><i></i> زنده</div>
+    </header>
+
+    <section class="summary">
+      <div><span>تعداد بازیکنان</span><strong>۵</strong></div>
+      <div><span>قانون اصلی</span><strong>فقط امتیاز منفی</strong></div>
+      <div><span>دسترسی ثبت</span><strong>فقط مدیر</strong></div>
+    </section>
+
+    <section class="panel">
+      <div class="section-head"><div><h2>جدول بازیکنان</h2><p>هرچه منفی کمتر، رتبه بهتر</p></div><span class="pill">جدول گروه</span></div>
+      <div id="players" class="players"><p class="muted">در حال بارگذاری…</p></div>
+    </section>
+
+    <section class="panel history-panel">
+      <div class="section-head"><div><h2>آخرین ثبت‌ها</h2><p>سوابق اخیر تخلفات</p></div></div>
+      <div id="history" class="history"><p class="muted">هنوز موردی ثبت نشده است.</p></div>
+    </section>
+
+    <section class="admin panel">
+      <div class="section-head"><div><h2>مدیریت پنل</h2><p>ورود مدیر برای ثبت امتیاز منفی</p></div><span id="adminBadge" class="pill">حالت مشاهده</span></div>
+      <div id="loginBox" class="login-row">
+        <input id="password" type="password" placeholder="رمز مدیر" autocomplete="current-password">
+        <button id="loginBtn">ورود مدیر</button>
+      </div>
+      <div id="adminBox" class="admin-actions" hidden>
+        <p class="success">دسترسی مدیر فعال است. برای ثبت منفی از دکمه کنار نام هر بازیکن استفاده کن.</p>
+        <button id="resetBtn" class="outline">صفر کردن امتیاز همه</button>
+        <button id="logoutBtn" class="ghost">خروج از مدیریت</button>
+      </div>
+      <p id="message" class="message" aria-live="polite"></p>
+    </section>
+    <footer>لیگ خوش‌صحبتی · پنل خصوصی گروه شما</footer>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>
